@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Good Night, My Love 💖</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        color: #fff;
+        text-align: center;
+    }
+
+    .container {
+        padding: 30px;
+        max-width: 600px;
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        margin-bottom: 20px;
+    }
+
+    .highlight {
+        font-weight: bold;
+        color: #ffe6eb;
+    }
+
+    .heart {
+        position: fixed;
+        bottom: -20px;
+        font-size: 20px;
+        animation: floatUp 6s linear infinite;
+        opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+        0% {
+            transform: translateY(0) scale(1);
+            opacity: 0.8;
+        }
+        100% {
+            transform: translateY(-100vh) scale(1.5);
+            opacity: 0;
+        }
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .footer {
+        margin-top: 30px;
+        font-size: 1rem;
+        opacity: 0.9;
+    }
+
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 2rem;
+        }
+        p {
+            font-size: 1rem;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Good Night, My Love 🌙💖</h1>
+
+    <p>
+        I just want you to know how <span class="highlight">amazing</span> you are.  
+        You’re doing your best, and that is more than enough.
+    </p>
+
+    <p>
+        Please stay calm, breathe gently, and rest your beautiful heart.  
+        No matter what you feel or face, <span class="highlight">I am always here for you</span>.
+    </p>
+
+    <p>
+        You are <span class="highlight">never alone</span>, my love.  
+        I’m holding you close in my heart tonight and always.
+    </p>
+
+    <div class="footer">
+        Sweet dreams 🤍  
+        Sleep peacefully, my beautiful heart 💕
+    </div>
+</div>
+
+<script>
+    const hearts = ["💖","💗","💓","💞","❤️"];
+
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerText = hearts[Math.floor(Math.random() * hearts.length)];
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = 4 + Math.random() * 4 + "s";
+        heart.style.fontSize = 16 + Math.random() * 24 + "px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 8000);
+    }
+
+    setInterval(createHeart, 400);
+</script>
+
+</body>
+</html>
